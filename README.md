@@ -2,6 +2,8 @@
 
 **Made by DPaldus**
 
+## [▶ Hrát online](https://dpaldus.github.io/MAZGAL-FROM-HELL/)
+
 3D groteska do prohlížeče. Dvoumetrový Wuandelle s obřím afrem se plíží Mazgalovou chatou, chystá mu lotroviny a schovává se, než to bouchne.
 
 ![Hlavní menu](obrazky/menu.jpg)
@@ -11,7 +13,9 @@
 
 ## Jak hrát
 
-Stáhni celou složku (**Code → Download ZIP**), rozbal ji a dvojklikni na `index.html`. Nic se neinstaluje a internet není potřeba. Hra je dělaná na počítač s myší a klávesnicí.
+Nejrychlejší je [hrát rovnou v prohlížeči](https://dpaldus.github.io/MAZGAL-FROM-HELL/).
+
+Bez internetu: stáhni celou složku (**Code → Download ZIP**), rozbal ji a dvojklikni na `index.html`. Nic se neinstaluje. Hra je dělaná na počítač s myší a klávesnicí.
 
 | Ovládání | |
 |---|---|
