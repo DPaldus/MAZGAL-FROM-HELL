@@ -1,0 +1,21 @@
+HUDBA A ZVUKY VE HŘE
+Všechno je volné dílo (public domain) nebo CC0: smí se používat i šířit zdarma a autora není povinné uvádět.
+
+HUDBA (upravená hlasitost, převod do MP3)
+menu.mp3     Julius Fučík: Vjezd gladiátorů. Hraje U.S. Marine Band.
+             https://commons.wikimedia.org/wiki/File:Julius_Fučík's_"Entrance_of_the_Gladiators",_performed_by_the_U.S._Marine_Band.oga
+klid1.mp3    Naftule Brandwein: Der Heyser Bulgar. Hraje U.S. Air Force Band of the Rockies, Stellar Brass.
+             https://commons.wikimedia.org/wiki/File:Der_Heyser_Bulgar_-_Stellar_Brass_-_United_States_Air_Force_Band_of_the_Rockies.mp3
+klid2.mp3    Edvard Grieg: Anitřin tanec (Peer Gynt). Hraje Musopen Symphony.
+             https://commons.wikimedia.org/wiki/File:Grieg_-_Peer_Gynt_Suite_No._1,_Op._46_-_III._Anitra's_Dance_(Musopen_Symphony).flac
+napeti.mp3   Edvard Grieg: V jeskyni krále hor (Peer Gynt). Hraje Český národní symfonický orchestr pro Musopen.
+             https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg
+honicka.mp3  Nikolaj Rimskij-Korsakov: Let čmeláka. Hraje U.S. Air Force Band, Strolling Strings.
+             https://commons.wikimedia.org/wiki/File:Flight_of_the_Bumblebee_-_Strolling_Strings_-_United_States_Air_Force_Band.mp3
+
+ZVUKY (js/zvuky.js, vše CC0)
+Kenney: Impact Sounds, RPG Audio, Music Jingles          https://kenney.nl/assets
+BigSoundBank: mňoukání 0494 a 1889, telefon 3305, smích 0475, 0490, 2093, 2096, 2097, potlesk 0019    https://bigsoundbank.com
+AuraVoice: Group giggling                                 https://opengameart.org/content/group-giggling
+
+Vlastní hudba: stačí nahradit MP3 se stejným jménem.
